@@ -1,0 +1,17 @@
+:root{--bg:#0f172a;--card:#0b1220;--muted:#93c5fd}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui;background:var(--bg);color:#e6eef8}
+nav{display:flex;justify-content:space-between;padding:12px 20px;background:#071127}
+.brand{font-weight:700}
+.container{max-width:1100px;margin:18px auto;padding:12px;display:grid;grid-template-columns:300px 1fr;gap:16px}
+.sidebar{background:var(--card);padding:12px;border-radius:12px;height:80vh;overflow:auto}
+.chatbox{background:var(--card);padding:12px;border-radius:12px;height:80vh;display:flex;flex-direction:column}
+.user-row{display:flex;align-items:center;justify-content:space-between;padding:8px;border-radius:8px;margin-bottom:8px;border:1px solid #152236}
+.user-name{font-weight:600}
+.msg-list{flex:1;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:70%;padding:8px;border-radius:12px;background:#0b3150;border:1px solid #123;align-self:flex-start}
+.msg.me{background:#1e293b;align-self:flex-end}
+.input-row{display:flex;gap:8px;padding-top:12px}
+input,button,textarea{padding:10px;border-radius:8px;border:1px solid #203040;background:transparent;color:#e6eef8}
+.btn{cursor:pointer}
+.topbar{display:flex;align-items:center;gap:12px}
+.small{font-size:12px;color:#93c5fd}
